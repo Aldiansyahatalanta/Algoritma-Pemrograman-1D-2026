@@ -1,28 +1,28 @@
-asisten = []
+asisten = []   #list
 
 while True:
-    nama = input("Masukkan nama asisten: ")
+    nama = input("Masukkan nama asisten (Ketik cukup untuk berhenti) :")
 
     if nama == "cukup":
         break
 
     asisten.append(nama)
 
-asisten = tuple(asisten)
+asisten = tuple(asisten)  #immutable
 
 tambahan = input("Masukkan asisten tambahan: ")
 
 asisten_akhir = asisten + (tambahan,)
 
-hari = []
+hari = []  #list
 
 while True:
-    h = input("Masukkan nama hari: ")
+    h = input("Masukkan nama hari (ketik cukup untuk berhenti) : ")
 
     if h == "cukup":
         break
 
-    hari.append(h)
+    hari.append(h)   #menambahkan variabel
 
 hari = tuple(hari)
 

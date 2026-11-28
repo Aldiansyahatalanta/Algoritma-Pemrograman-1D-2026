@@ -1,15 +1,15 @@
-anggota = []
+anggota = []   #list
 
 while True:
     nama = input("Masukkan nama anggota: ")
     if nama == "selesai":
         break
 
-    anggota.append(nama)
+    anggota.append(nama) #nambah variabel
 print("Hasil Pemeriksaan:")
 i = 0
 while i < len(anggota):
-    if anggota[i] == "admin" or len(anggota[i]) < 4:
+    if anggota[i] == "admin" or len(anggota[i]) < 4:  #nama admin/kurang dari 3
         print(anggota[i], "tidak valid")
     else:
         print(anggota[i], "valid")

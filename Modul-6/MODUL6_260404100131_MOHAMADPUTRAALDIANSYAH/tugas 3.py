@@ -1,4 +1,4 @@
-pc = []
+pc = []   #list
 
 jumlah = int(input("Masukkan jumlah PC: "))
 
@@ -6,17 +6,23 @@ for i in range(jumlah):
     print("\nData PC ke-", i + 1)
 
     nama = input("Masukkan nama PC: ")
-    status = input("Masukkan status PC (Normal/Rusak): ")
-    ram = input("Masukkan kapasitas RAM: ")
+    status = input("Masukkan status PC (normal/rusak): ")
+    
+  
+    try:                                              #integer membuat jadi angka
+        ram = int(input("Masukkan kapasitas RAM: "))
+    except ValueError:                                 #eror klu input bkn angka
+        ram = input_ram_mentah = "kacau" 
 
     pc.append([nama, status, ram])
 
 
 def evaluasi(status, ram):
-    if status == "Normal" and ram >= 8:
-        return "Layak"
+   
+    if status.lower() == "normal" and ram >= 8: #lower biar jadi serasih
+        return "layak"
     else:
-        return "Tidak Layak"
+        return "tidak Layak"
 
 
 print("\nHasil Evaluasi:")
